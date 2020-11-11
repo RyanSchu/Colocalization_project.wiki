@@ -22,6 +22,8 @@ Specify the file path for the GWAS dataset for a specific trait.
 
 Specify the mode of analysis to be done by coloc ("bse" for when you wish to use beta and standard error values, and "p" for when you wish to use p-values).
 
+The coloc function can be run using either beta and standard error values (“bse”), or using p-values (“p”). It cannot run using both, so only one method may be specified for analysis. Choice of method will be based on the availability of these values in your dataset; for example, if your dataset only contains p-values, then chose the p-value method, "p". 
+
 **eqtlGeneCol=**
 
 Specify the column number containing the gene ID numbers from the eQTL dataset.
