@@ -123,5 +123,5 @@ _Output:_
 
 The output will contain the p-values for the five hypotheses tests that can be run using coloc. In this example, we would look at the p-values obtained for H3, which will tell us if an SNP is causal for these two traits on distinct variants. This analysis is performed on all of the genes contained in the dataset, of which we are able to test H3 for each of these genes. 
 
-Sensitivity analysis plots will also be generated and saved locally as PDF files. These plots will be generated for genes that fulfill the H4 > 0.5 prior probability rule.  
+Sensitivity analysis plots will also be generated and saved locally as PDF files. These plots will be generated for genes that fulfill the H4 > 0.5 prior probability rule. This means that the results of this analysis for these genes pass the decision rule, and that we can subsequently test the hypotheses for these genes.  
       
