@@ -88,8 +88,7 @@ _**Example:**_
 
 Here, we want to determine if there is a single causal variant for two traits on any of the SNPs from a dataset containing genetic information from an African American sample. 
 
-In this example, we will use the available p-values to perform the analysis, under the H4 > 0.5 posterior probability rule. 
-
+In this example, we will use the available p-values to perform the analysis:
 
      source("/Users/r/Desktop/coloc_project_functions.R.txt")
 
@@ -123,4 +122,6 @@ _Output:_
      .....
 
 The output will contain the p-values for the five hypotheses tests that can be run using coloc. In this example, we would look at the p-values obtained for H3, which will tell us if an SNP is causal for these two traits on distinct variants. This analysis is performed on all of the genes contained in the dataset, of which we are able to test H3 for each of these genes. 
+
+Sensitivity analysis plots will also be generated and saved locally as PDF files. These plots will be generated for genes that fulfill the H4 > 0.5 prior probability rule.  
       
